@@ -150,8 +150,8 @@
 
 ## We remove Connection by: -
 1. Search on windows “credential” & go “Credential Manager”
-2. Go to windows Credentials
-3. Click      right side of [git:github](git:https://github.com)
+2. Go to Windows Credentials
+3. Click      right side of [github](git:https://github.com)
 4. Click Remove & press Yes
 
 ## Now we disconnect local & Remote Repo
