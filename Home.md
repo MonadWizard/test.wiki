@@ -1,6 +1,14 @@
-# Welcome to the test wiki!
+# here we learn how to work with git and GitHub repository
 
+## I think you know basic about git and GitHub.
 
+### so, we just see all commands , which are used to work with git and Github.
+
+#
+#
+#
+#
+#
 
 ## 1. Create Directory for repo by:   
                    ` mkdir FolderName ` 
