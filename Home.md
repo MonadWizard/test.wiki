@@ -210,9 +210,7 @@
 #
 `git stash save "your comment"`
 #
-### than
-#
-``
+
 # than for get rid of the shash
 #
 ` git stash drop `
