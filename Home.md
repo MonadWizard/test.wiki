@@ -204,6 +204,17 @@
 #
 1st go to repo directory then open git bash than type
 #
+` git pull origin master `
+#
+### than
+#
+`git stash save "your comment"`
+#
+### than
+#
+``
+# than for get rid of the shash
+#
 ` git stash drop `
 
 
