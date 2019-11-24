@@ -174,6 +174,8 @@
       ` git push origin master `
          
       ` fatal: I don't handle protocol 'https' `
+### try
+     `git push origin master -f`
 
 
 # Fix it removing that reference
@@ -199,6 +201,9 @@
 
 
 # for take update from remote repository (git) to local repository(hardDisk)
+#
 1st go to repo directory then open git bash than type
+#
 ` git stash drop `
+
 
