@@ -198,6 +198,7 @@
 ` git push origin master `
 
 
-
-
+# for take update from remote repository (git) to local repository(hardDisk)
+1st go to repo directory then open git bash than type
+` git stash drop `
 
